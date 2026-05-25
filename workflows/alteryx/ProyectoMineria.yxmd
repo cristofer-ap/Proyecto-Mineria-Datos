@@ -1,0 +1,468 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2025.2" RunE2="T">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="102" y="42" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File />
+          <FormatSpecificOptions UseDcm="true" Format="23" RecordLimit="">
+            <SingleRowFetch>False</SingleRowFetch>
+            <ReadCentroids>False</ReadCentroids>
+            <Query>select [adPRUEBA].[dbo].[admClientes].[CIDCLIENTEPROVEEDOR],
+	[adPRUEBA].[dbo].[admClientes].[CRAZONSOCIAL],
+	[adPRUEBA].[dbo].[admClientes].[CFECHAALTA],
+	[adPRUEBA].[dbo].[admClientes].[CTIPOCLIENTE],
+	[adPRUEBA].[dbo].[admClientes].[CESTATUS],
+	[adPRUEBA].[dbo].[admClientes].[CLIMITECREDITOCLIENTE],
+	[adPRUEBA].[dbo].[admClientes].[CDIASCREDITOCLIENTE],
+	[adPRUEBA].[dbo].[admClientes].[CBANEXCEDERCREDITO],
+	[adPRUEBA].[dbo].[admClientes].[CINTERESMORATORIO],
+	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOPRONTOPAGO],
+	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOMOVTO],
+	[adPRUEBA].[dbo].[admClientes].[CDESCUENTODOCTO] 
+from [adPRUEBA].[dbo].[admClientes]</Query>
+            <TableStyle>Quoted</TableStyle>
+            <PostSQL />
+            <CacheData>False</CacheData>
+            <Table />
+            <SessionReadOnly>True</SessionReadOnly>
+            <ReadUncommitted>False</ReadUncommitted>
+            <Connection DcmType="ConnectionId" DcmTitle="SQLMineria" DcmSchemaId="database-odbc-dsn-mssql-nocreds">bbf13e5d-cabe-46ce-8667-f0cb6ee6bba2</Connection>
+            <NoProgress>True</NoProgress>
+            <PreSQLOnConfig>True</PreSQLOnConfig>
+            <PreSQL />
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>dcm:SQLMineria
+Query=select [adPRUEBA].[dbo].[adm...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="CIDCLIENTEPROVEEDOR" source="File: select [adPRUEBA].[dbo].[admClientes].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admClientes].[CRAZONSOCIAL],&#xA;	[adPRUEBA].[dbo].[admClientes].[CFECHAALTA],&#xA;	[adPRUEBA].[dbo].[admClientes].[CTIPOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CESTATUS],&#xA;	[adPRUEBA].[dbo].[admClientes].[CLIMITECREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDIASCREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CBANEXCEDERCREDITO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CINTERESMORATORIO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOMOVTO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTODOCTO] &#xA;from [adPRUEBA].[dbo].[admClientes]" type="Int32" />
+            <Field name="CRAZONSOCIAL" size="60" source="File: select [adPRUEBA].[dbo].[admClientes].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admClientes].[CRAZONSOCIAL],&#xA;	[adPRUEBA].[dbo].[admClientes].[CFECHAALTA],&#xA;	[adPRUEBA].[dbo].[admClientes].[CTIPOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CESTATUS],&#xA;	[adPRUEBA].[dbo].[admClientes].[CLIMITECREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDIASCREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CBANEXCEDERCREDITO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CINTERESMORATORIO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOMOVTO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTODOCTO] &#xA;from [adPRUEBA].[dbo].[admClientes]" type="V_String" />
+            <Field name="CFECHAALTA" size="19" source="File: select [adPRUEBA].[dbo].[admClientes].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admClientes].[CRAZONSOCIAL],&#xA;	[adPRUEBA].[dbo].[admClientes].[CFECHAALTA],&#xA;	[adPRUEBA].[dbo].[admClientes].[CTIPOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CESTATUS],&#xA;	[adPRUEBA].[dbo].[admClientes].[CLIMITECREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDIASCREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CBANEXCEDERCREDITO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CINTERESMORATORIO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOMOVTO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTODOCTO] &#xA;from [adPRUEBA].[dbo].[admClientes]" type="DateTime" />
+            <Field name="CTIPOCLIENTE" source="File: select [adPRUEBA].[dbo].[admClientes].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admClientes].[CRAZONSOCIAL],&#xA;	[adPRUEBA].[dbo].[admClientes].[CFECHAALTA],&#xA;	[adPRUEBA].[dbo].[admClientes].[CTIPOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CESTATUS],&#xA;	[adPRUEBA].[dbo].[admClientes].[CLIMITECREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDIASCREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CBANEXCEDERCREDITO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CINTERESMORATORIO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOMOVTO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTODOCTO] &#xA;from [adPRUEBA].[dbo].[admClientes]" type="Int32" />
+            <Field name="CESTATUS" source="File: select [adPRUEBA].[dbo].[admClientes].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admClientes].[CRAZONSOCIAL],&#xA;	[adPRUEBA].[dbo].[admClientes].[CFECHAALTA],&#xA;	[adPRUEBA].[dbo].[admClientes].[CTIPOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CESTATUS],&#xA;	[adPRUEBA].[dbo].[admClientes].[CLIMITECREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDIASCREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CBANEXCEDERCREDITO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CINTERESMORATORIO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOMOVTO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTODOCTO] &#xA;from [adPRUEBA].[dbo].[admClientes]" type="Int32" />
+            <Field name="CLIMITECREDITOCLIENTE" source="File: select [adPRUEBA].[dbo].[admClientes].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admClientes].[CRAZONSOCIAL],&#xA;	[adPRUEBA].[dbo].[admClientes].[CFECHAALTA],&#xA;	[adPRUEBA].[dbo].[admClientes].[CTIPOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CESTATUS],&#xA;	[adPRUEBA].[dbo].[admClientes].[CLIMITECREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDIASCREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CBANEXCEDERCREDITO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CINTERESMORATORIO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOMOVTO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTODOCTO] &#xA;from [adPRUEBA].[dbo].[admClientes]" type="Double" />
+            <Field name="CDIASCREDITOCLIENTE" source="File: select [adPRUEBA].[dbo].[admClientes].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admClientes].[CRAZONSOCIAL],&#xA;	[adPRUEBA].[dbo].[admClientes].[CFECHAALTA],&#xA;	[adPRUEBA].[dbo].[admClientes].[CTIPOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CESTATUS],&#xA;	[adPRUEBA].[dbo].[admClientes].[CLIMITECREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDIASCREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CBANEXCEDERCREDITO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CINTERESMORATORIO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOMOVTO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTODOCTO] &#xA;from [adPRUEBA].[dbo].[admClientes]" type="Int32" />
+            <Field name="CBANEXCEDERCREDITO" source="File: select [adPRUEBA].[dbo].[admClientes].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admClientes].[CRAZONSOCIAL],&#xA;	[adPRUEBA].[dbo].[admClientes].[CFECHAALTA],&#xA;	[adPRUEBA].[dbo].[admClientes].[CTIPOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CESTATUS],&#xA;	[adPRUEBA].[dbo].[admClientes].[CLIMITECREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDIASCREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CBANEXCEDERCREDITO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CINTERESMORATORIO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOMOVTO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTODOCTO] &#xA;from [adPRUEBA].[dbo].[admClientes]" type="Int32" />
+            <Field name="CINTERESMORATORIO" source="File: select [adPRUEBA].[dbo].[admClientes].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admClientes].[CRAZONSOCIAL],&#xA;	[adPRUEBA].[dbo].[admClientes].[CFECHAALTA],&#xA;	[adPRUEBA].[dbo].[admClientes].[CTIPOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CESTATUS],&#xA;	[adPRUEBA].[dbo].[admClientes].[CLIMITECREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDIASCREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CBANEXCEDERCREDITO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CINTERESMORATORIO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOMOVTO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTODOCTO] &#xA;from [adPRUEBA].[dbo].[admClientes]" type="Double" />
+            <Field name="CDESCUENTOPRONTOPAGO" source="File: select [adPRUEBA].[dbo].[admClientes].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admClientes].[CRAZONSOCIAL],&#xA;	[adPRUEBA].[dbo].[admClientes].[CFECHAALTA],&#xA;	[adPRUEBA].[dbo].[admClientes].[CTIPOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CESTATUS],&#xA;	[adPRUEBA].[dbo].[admClientes].[CLIMITECREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDIASCREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CBANEXCEDERCREDITO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CINTERESMORATORIO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOMOVTO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTODOCTO] &#xA;from [adPRUEBA].[dbo].[admClientes]" type="Double" />
+            <Field name="CDESCUENTOMOVTO" source="File: select [adPRUEBA].[dbo].[admClientes].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admClientes].[CRAZONSOCIAL],&#xA;	[adPRUEBA].[dbo].[admClientes].[CFECHAALTA],&#xA;	[adPRUEBA].[dbo].[admClientes].[CTIPOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CESTATUS],&#xA;	[adPRUEBA].[dbo].[admClientes].[CLIMITECREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDIASCREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CBANEXCEDERCREDITO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CINTERESMORATORIO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOMOVTO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTODOCTO] &#xA;from [adPRUEBA].[dbo].[admClientes]" type="Double" />
+            <Field name="CDESCUENTODOCTO" source="File: select [adPRUEBA].[dbo].[admClientes].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admClientes].[CRAZONSOCIAL],&#xA;	[adPRUEBA].[dbo].[admClientes].[CFECHAALTA],&#xA;	[adPRUEBA].[dbo].[admClientes].[CTIPOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CESTATUS],&#xA;	[adPRUEBA].[dbo].[admClientes].[CLIMITECREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDIASCREDITOCLIENTE],&#xA;	[adPRUEBA].[dbo].[admClientes].[CBANEXCEDERCREDITO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CINTERESMORATORIO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTOMOVTO],&#xA;	[adPRUEBA].[dbo].[admClientes].[CDESCUENTODOCTO] &#xA;from [adPRUEBA].[dbo].[admClientes]" type="Double" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="126" y="186" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File />
+          <FormatSpecificOptions UseDcm="true" Format="23" RecordLimit="">
+            <SingleRowFetch>False</SingleRowFetch>
+            <ReadCentroids>False</ReadCentroids>
+            <Query>select [adPRUEBA].[dbo].[admDocumentos].[CIDDOCUMENTO],
+	[adPRUEBA].[dbo].[admDocumentos].[CIDCLIENTEPROVEEDOR],
+	[adPRUEBA].[dbo].[admDocumentos].[CFECHA],
+	[adPRUEBA].[dbo].[admDocumentos].[CTOTAL],
+	[adPRUEBA].[dbo].[admDocumentos].[CNETO],
+	[adPRUEBA].[dbo].[admDocumentos].[CPENDIENTE],
+	[adPRUEBA].[dbo].[admDocumentos].[CTOTALUNIDADES],
+	[adPRUEBA].[dbo].[admDocumentos].[CFECHAVENCIMIENTO],
+	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOPRONTOPAGO],
+	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTODOC1],
+	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOMOV] 
+from [adPRUEBA].[dbo].[admDocumentos]</Query>
+            <TableStyle>Quoted</TableStyle>
+            <PostSQL />
+            <CacheData>False</CacheData>
+            <Table />
+            <SessionReadOnly>True</SessionReadOnly>
+            <ReadUncommitted>False</ReadUncommitted>
+            <Connection DcmType="ConnectionId" DcmTitle="SQLMineria" DcmSchemaId="database-odbc-dsn-mssql-nocreds">bbf13e5d-cabe-46ce-8667-f0cb6ee6bba2</Connection>
+            <NoProgress>True</NoProgress>
+            <PreSQLOnConfig>True</PreSQLOnConfig>
+            <PreSQL />
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>dcm:SQLMineria
+Query=select [adPRUEBA].[dbo].[adm...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="CIDDOCUMENTO" source="File: select [adPRUEBA].[dbo].[admDocumentos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CPENDIENTE],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTALUNIDADES],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHAVENCIMIENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTODOC1],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOMOV] &#xA;from [adPRUEBA].[dbo].[admDocumentos]" type="Int32" />
+            <Field name="CIDCLIENTEPROVEEDOR" source="File: select [adPRUEBA].[dbo].[admDocumentos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CPENDIENTE],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTALUNIDADES],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHAVENCIMIENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTODOC1],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOMOV] &#xA;from [adPRUEBA].[dbo].[admDocumentos]" type="Int32" />
+            <Field name="CFECHA" size="19" source="File: select [adPRUEBA].[dbo].[admDocumentos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CPENDIENTE],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTALUNIDADES],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHAVENCIMIENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTODOC1],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOMOV] &#xA;from [adPRUEBA].[dbo].[admDocumentos]" type="DateTime" />
+            <Field name="CTOTAL" source="File: select [adPRUEBA].[dbo].[admDocumentos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CPENDIENTE],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTALUNIDADES],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHAVENCIMIENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTODOC1],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOMOV] &#xA;from [adPRUEBA].[dbo].[admDocumentos]" type="Double" />
+            <Field name="CNETO" source="File: select [adPRUEBA].[dbo].[admDocumentos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CPENDIENTE],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTALUNIDADES],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHAVENCIMIENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTODOC1],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOMOV] &#xA;from [adPRUEBA].[dbo].[admDocumentos]" type="Double" />
+            <Field name="CPENDIENTE" source="File: select [adPRUEBA].[dbo].[admDocumentos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CPENDIENTE],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTALUNIDADES],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHAVENCIMIENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTODOC1],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOMOV] &#xA;from [adPRUEBA].[dbo].[admDocumentos]" type="Double" />
+            <Field name="CTOTALUNIDADES" source="File: select [adPRUEBA].[dbo].[admDocumentos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CPENDIENTE],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTALUNIDADES],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHAVENCIMIENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTODOC1],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOMOV] &#xA;from [adPRUEBA].[dbo].[admDocumentos]" type="Double" />
+            <Field name="CFECHAVENCIMIENTO" size="19" source="File: select [adPRUEBA].[dbo].[admDocumentos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CPENDIENTE],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTALUNIDADES],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHAVENCIMIENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTODOC1],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOMOV] &#xA;from [adPRUEBA].[dbo].[admDocumentos]" type="DateTime" />
+            <Field name="CDESCUENTOPRONTOPAGO" source="File: select [adPRUEBA].[dbo].[admDocumentos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CPENDIENTE],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTALUNIDADES],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHAVENCIMIENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTODOC1],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOMOV] &#xA;from [adPRUEBA].[dbo].[admDocumentos]" type="Double" />
+            <Field name="CDESCUENTODOC1" source="File: select [adPRUEBA].[dbo].[admDocumentos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CPENDIENTE],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTALUNIDADES],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHAVENCIMIENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTODOC1],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOMOV] &#xA;from [adPRUEBA].[dbo].[admDocumentos]" type="Double" />
+            <Field name="CDESCUENTOMOV" source="File: select [adPRUEBA].[dbo].[admDocumentos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CIDCLIENTEPROVEEDOR],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CPENDIENTE],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CTOTALUNIDADES],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CFECHAVENCIMIENTO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOPRONTOPAGO],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTODOC1],&#xA;	[adPRUEBA].[dbo].[admDocumentos].[CDESCUENTOMOV] &#xA;from [adPRUEBA].[dbo].[admDocumentos]" type="Double" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="174" y="330" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File />
+          <FormatSpecificOptions UseDcm="true" Format="23" RecordLimit="">
+            <SingleRowFetch>False</SingleRowFetch>
+            <ReadCentroids>False</ReadCentroids>
+            <Query>select [adPRUEBA].[dbo].[admMovimientos].[CIDMOVIMIENTO],
+	[adPRUEBA].[dbo].[admMovimientos].[CIDDOCUMENTO],
+	[adPRUEBA].[dbo].[admMovimientos].[CIDPRODUCTO],
+	[adPRUEBA].[dbo].[admMovimientos].[CPRECIO],
+	[adPRUEBA].[dbo].[admMovimientos].[CNETO],
+	[adPRUEBA].[dbo].[admMovimientos].[CTOTAL],
+	[adPRUEBA].[dbo].[admMovimientos].[CDESCUENTO1],
+	[adPRUEBA].[dbo].[admMovimientos].[CFECHA],
+	[adPRUEBA].[dbo].[admMovimientos].[CUNIDADES] 
+from [adPRUEBA].[dbo].[admMovimientos]</Query>
+            <TableStyle>Quoted</TableStyle>
+            <PostSQL />
+            <CacheData>False</CacheData>
+            <Table />
+            <SessionReadOnly>True</SessionReadOnly>
+            <ReadUncommitted>False</ReadUncommitted>
+            <Connection DcmType="ConnectionId" DcmTitle="SQLMineria" DcmSchemaId="database-odbc-dsn-mssql-nocreds">bbf13e5d-cabe-46ce-8667-f0cb6ee6bba2</Connection>
+            <NoProgress>True</NoProgress>
+            <PreSQLOnConfig>True</PreSQLOnConfig>
+            <PreSQL />
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>dcm:SQLMineria
+Query=select [adPRUEBA].[dbo].[adm...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="CIDMOVIMIENTO" source="File: select [adPRUEBA].[dbo].[admMovimientos].[CIDMOVIMIENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CPRECIO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CDESCUENTO1],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CUNIDADES] &#xA;from [adPRUEBA].[dbo].[admMovimientos]" type="Int32" />
+            <Field name="CIDDOCUMENTO" source="File: select [adPRUEBA].[dbo].[admMovimientos].[CIDMOVIMIENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CPRECIO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CDESCUENTO1],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CUNIDADES] &#xA;from [adPRUEBA].[dbo].[admMovimientos]" type="Int32" />
+            <Field name="CIDPRODUCTO" source="File: select [adPRUEBA].[dbo].[admMovimientos].[CIDMOVIMIENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CPRECIO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CDESCUENTO1],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CUNIDADES] &#xA;from [adPRUEBA].[dbo].[admMovimientos]" type="Int32" />
+            <Field name="CPRECIO" source="File: select [adPRUEBA].[dbo].[admMovimientos].[CIDMOVIMIENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CPRECIO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CDESCUENTO1],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CUNIDADES] &#xA;from [adPRUEBA].[dbo].[admMovimientos]" type="Double" />
+            <Field name="CNETO" source="File: select [adPRUEBA].[dbo].[admMovimientos].[CIDMOVIMIENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CPRECIO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CDESCUENTO1],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CUNIDADES] &#xA;from [adPRUEBA].[dbo].[admMovimientos]" type="Double" />
+            <Field name="CTOTAL" source="File: select [adPRUEBA].[dbo].[admMovimientos].[CIDMOVIMIENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CPRECIO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CDESCUENTO1],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CUNIDADES] &#xA;from [adPRUEBA].[dbo].[admMovimientos]" type="Double" />
+            <Field name="CDESCUENTO1" source="File: select [adPRUEBA].[dbo].[admMovimientos].[CIDMOVIMIENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CPRECIO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CDESCUENTO1],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CUNIDADES] &#xA;from [adPRUEBA].[dbo].[admMovimientos]" type="Double" />
+            <Field name="CFECHA" size="19" source="File: select [adPRUEBA].[dbo].[admMovimientos].[CIDMOVIMIENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CPRECIO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CDESCUENTO1],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CUNIDADES] &#xA;from [adPRUEBA].[dbo].[admMovimientos]" type="DateTime" />
+            <Field name="CUNIDADES" source="File: select [adPRUEBA].[dbo].[admMovimientos].[CIDMOVIMIENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDDOCUMENTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CIDPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CPRECIO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CNETO],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CTOTAL],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CDESCUENTO1],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CFECHA],&#xA;	[adPRUEBA].[dbo].[admMovimientos].[CUNIDADES] &#xA;from [adPRUEBA].[dbo].[admMovimientos]" type="Double" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="4">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="330" y="414" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File />
+          <FormatSpecificOptions UseDcm="true" Format="23" RecordLimit="">
+            <SingleRowFetch>False</SingleRowFetch>
+            <ReadCentroids>False</ReadCentroids>
+            <Query>select [adPRUEBA].[dbo].[admProductos].[CIDPRODUCTO],
+	[adPRUEBA].[dbo].[admProductos].[CNOMBREPRODUCTO],
+	[adPRUEBA].[dbo].[admProductos].[CTIPOPRODUCTO],
+	[adPRUEBA].[dbo].[admProductos].[CMARGENUTILIDAD],
+	[adPRUEBA].[dbo].[admProductos].[CCOSTOESTANDAR],
+	[adPRUEBA].[dbo].[admProductos].[CPRECIO1],
+	[adPRUEBA].[dbo].[admProductos].[CSTATUSPRODUCTO] 
+from [adPRUEBA].[dbo].[admProductos]</Query>
+            <TableStyle>Quoted</TableStyle>
+            <PostSQL />
+            <CacheData>False</CacheData>
+            <Table />
+            <SessionReadOnly>True</SessionReadOnly>
+            <ReadUncommitted>False</ReadUncommitted>
+            <Connection DcmType="ConnectionId" DcmTitle="SQLMineria" DcmSchemaId="database-odbc-dsn-mssql-nocreds">bbf13e5d-cabe-46ce-8667-f0cb6ee6bba2</Connection>
+            <NoProgress>True</NoProgress>
+            <PreSQLOnConfig>True</PreSQLOnConfig>
+            <PreSQL />
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>dcm:SQLMineria
+Query=select [adPRUEBA].[dbo].[adm...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="CIDPRODUCTO" source="File: select [adPRUEBA].[dbo].[admProductos].[CIDPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CNOMBREPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CTIPOPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CMARGENUTILIDAD],&#xA;	[adPRUEBA].[dbo].[admProductos].[CCOSTOESTANDAR],&#xA;	[adPRUEBA].[dbo].[admProductos].[CPRECIO1],&#xA;	[adPRUEBA].[dbo].[admProductos].[CSTATUSPRODUCTO] &#xA;from [adPRUEBA].[dbo].[admProductos]" type="Int32" />
+            <Field name="CNOMBREPRODUCTO" size="60" source="File: select [adPRUEBA].[dbo].[admProductos].[CIDPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CNOMBREPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CTIPOPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CMARGENUTILIDAD],&#xA;	[adPRUEBA].[dbo].[admProductos].[CCOSTOESTANDAR],&#xA;	[adPRUEBA].[dbo].[admProductos].[CPRECIO1],&#xA;	[adPRUEBA].[dbo].[admProductos].[CSTATUSPRODUCTO] &#xA;from [adPRUEBA].[dbo].[admProductos]" type="V_String" />
+            <Field name="CTIPOPRODUCTO" source="File: select [adPRUEBA].[dbo].[admProductos].[CIDPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CNOMBREPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CTIPOPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CMARGENUTILIDAD],&#xA;	[adPRUEBA].[dbo].[admProductos].[CCOSTOESTANDAR],&#xA;	[adPRUEBA].[dbo].[admProductos].[CPRECIO1],&#xA;	[adPRUEBA].[dbo].[admProductos].[CSTATUSPRODUCTO] &#xA;from [adPRUEBA].[dbo].[admProductos]" type="Int32" />
+            <Field name="CMARGENUTILIDAD" source="File: select [adPRUEBA].[dbo].[admProductos].[CIDPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CNOMBREPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CTIPOPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CMARGENUTILIDAD],&#xA;	[adPRUEBA].[dbo].[admProductos].[CCOSTOESTANDAR],&#xA;	[adPRUEBA].[dbo].[admProductos].[CPRECIO1],&#xA;	[adPRUEBA].[dbo].[admProductos].[CSTATUSPRODUCTO] &#xA;from [adPRUEBA].[dbo].[admProductos]" type="Double" />
+            <Field name="CCOSTOESTANDAR" source="File: select [adPRUEBA].[dbo].[admProductos].[CIDPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CNOMBREPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CTIPOPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CMARGENUTILIDAD],&#xA;	[adPRUEBA].[dbo].[admProductos].[CCOSTOESTANDAR],&#xA;	[adPRUEBA].[dbo].[admProductos].[CPRECIO1],&#xA;	[adPRUEBA].[dbo].[admProductos].[CSTATUSPRODUCTO] &#xA;from [adPRUEBA].[dbo].[admProductos]" type="Double" />
+            <Field name="CPRECIO1" source="File: select [adPRUEBA].[dbo].[admProductos].[CIDPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CNOMBREPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CTIPOPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CMARGENUTILIDAD],&#xA;	[adPRUEBA].[dbo].[admProductos].[CCOSTOESTANDAR],&#xA;	[adPRUEBA].[dbo].[admProductos].[CPRECIO1],&#xA;	[adPRUEBA].[dbo].[admProductos].[CSTATUSPRODUCTO] &#xA;from [adPRUEBA].[dbo].[admProductos]" type="Double" />
+            <Field name="CSTATUSPRODUCTO" source="File: select [adPRUEBA].[dbo].[admProductos].[CIDPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CNOMBREPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CTIPOPRODUCTO],&#xA;	[adPRUEBA].[dbo].[admProductos].[CMARGENUTILIDAD],&#xA;	[adPRUEBA].[dbo].[admProductos].[CCOSTOESTANDAR],&#xA;	[adPRUEBA].[dbo].[admProductos].[CPRECIO1],&#xA;	[adPRUEBA].[dbo].[admProductos].[CSTATUSPRODUCTO] &#xA;from [adPRUEBA].[dbo].[admProductos]" type="Int32" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="5">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="306" y="66" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="CIDCLIENTEPROVEEDOR" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="CIDCLIENTEPROVEEDOR" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_CIDCLIENTEPROVEEDOR" selected="True" rename="Right_CIDCLIENTEPROVEEDOR" input="Right_" />
+                <SelectField field="Right_CDESCUENTOPRONTOPAGO" selected="True" rename="Right_CDESCUENTOPRONTOPAGO" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="6">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="402" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="CIDDOCUMENTO" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="CIDDOCUMENTO" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_CIDDOCUMENTO" selected="True" rename="Right_CIDDOCUMENTO" input="Right_" />
+                <SelectField field="Right_CNETO" selected="True" rename="Right_CNETO" input="Right_" />
+                <SelectField field="Right_CTOTAL" selected="True" rename="Right_CTOTAL" input="Right_" />
+                <SelectField field="Right_CFECHA" selected="True" rename="Right_CFECHA" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="7">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="498" y="294" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="CIDPRODUCTO" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="CIDPRODUCTO" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_CIDPRODUCTO" selected="True" rename="Right_CIDPRODUCTO" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="8">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="606" y="366" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="CIDCLIENTEPROVEEDOR" action="GroupBy" rename="CIDCLIENTEPROVEEDOR" />
+            <SummarizeField field="CRAZONSOCIAL" action="First" rename="First_CRAZONSOCIAL" />
+            <SummarizeField field="CTOTAL" action="Sum" rename="Sum_CTOTAL" />
+            <SummarizeField field="CIDDOCUMENTO" action="CountDistinct" rename="CountDistinct_CIDDOCUMENTO" />
+            <SummarizeField field="CTOTAL" action="Avg" rename="Avg_CTOTAL" />
+            <SummarizeField field="CIDPRODUCTO" action="CountDistinct" rename="CountDistinct_CIDPRODUCTO" />
+            <SummarizeField field="CPRECIO" action="Avg" rename="Avg_CPRECIO" />
+            <SummarizeField field="CMARGENUTILIDAD" action="Avg" rename="Avg_CMARGENUTILIDAD" />
+            <SummarizeField field="CDIASCREDITOCLIENTE" action="Avg" rename="Avg_CDIASCREDITOCLIENTE" />
+            <SummarizeField field="CLIMITECREDITOCLIENTE" action="Avg" rename="Avg_CLIMITECREDITOCLIENTE" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="9">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="714" y="354" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="0">C:\Users\luisf\OneDrive\Escritorio\dataset_clientes.csv</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <LineEndStyle>CRLF</LineEndStyle>
+            <Delimeter>,</Delimeter>
+            <ForceQuotes>False</ForceQuotes>
+            <HeaderRow>True</HeaderRow>
+            <CodePage>28591</CodePage>
+            <WriteBOM>True</WriteBOM>
+            <SuppressBlankFile>False</SuppressBlankFile>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>dataset_clientes.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="5" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="5" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="6" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="Join" />
+      <Destination ToolID="6" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="7" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="6" Connection="Join" />
+      <Destination ToolID="7" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="7" Connection="Join" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>ProyectoMineria</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="b5c6fa37-1e5b-4647-9311-c35b25a0ae24" />
+      <Telemetry>
+        <PreviousWorkflowId value="49b4d4e6-8796-4a91-9c8f-5932ab4f868d" />
+        <OriginWorkflowId value="49b4d4e6-8796-4a91-9c8f-5932ab4f868d" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>
